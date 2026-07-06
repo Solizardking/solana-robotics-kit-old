@@ -1,0 +1,1 @@
+/Users/8bit/Downloads/SolanaAutomation/solana-robotics-network/scripts/solana-validator.sh
